@@ -1,0 +1,415 @@
+{
+  "DeBERTa-v3 Zero-Shot (Full Abstract)": {
+    "claim_level": {
+      "accuracy": 0.5466666666666666,
+      "accuracy_ci": [
+        0.49333333333333335,
+        0.6
+      ],
+      "macro_f1": 0.5239827640569162,
+      "macro_f1_ci": [
+        0.46858195250182,
+        0.5786690347014998
+      ],
+      "per_class_f1": {
+        "SUPPORT": {
+          "f1": 0.6348122866894198,
+          "ci": [
+            0.5704461303905909,
+            0.6948191708953297
+          ]
+        },
+        "CONTRADICT": {
+          "f1": 0.5323741007194245,
+          "ci": [
+            0.42643874478925425,
+            0.6344827586206897
+          ]
+        },
+        "NOT ENOUGH INFO": {
+          "f1": 0.40476190476190477,
+          "ci": [
+            0.30869901910170366,
+            0.4864864864864865
+          ]
+        }
+      }
+    },
+    "scifact_official": {
+      "abstract_label_only": {
+        "precision": 0.373,
+        "recall": 0.4354,
+        "f1": 0.4018
+      },
+      "abstract_rationalized": {
+        "precision": 0.373,
+        "recall": 0.4354,
+        "f1": 0.4018
+      },
+      "sentence_selection": {
+        "precision": 0.0861,
+        "recall": 0.5792,
+        "f1": 0.1499
+      },
+      "sentence_label": {
+        "precision": 0.0678,
+        "recall": 0.4563,
+        "f1": 0.1181
+      }
+    }
+  },
+  "DeBERTa-v3 Zero-Shot (Stage 2 S_hat)": {
+    "claim_level": {
+      "accuracy": 0.6233333333333333,
+      "accuracy_ci": [
+        0.57,
+        0.6766666666666666
+      ],
+      "macro_f1": 0.6069004580122852,
+      "macro_f1_ci": [
+        0.547703645070637,
+        0.6626162287851395
+      ],
+      "per_class_f1": {
+        "SUPPORT": {
+          "f1": 0.5517241379310345,
+          "ci": [
+            0.46153846153846156,
+            0.6349299719887955
+          ]
+        },
+        "CONTRADICT": {
+          "f1": 0.5981308411214953,
+          "ci": [
+            0.4827586206896552,
+            0.7037111111111111
+          ]
+        },
+        "NOT ENOUGH INFO": {
+          "f1": 0.670846394984326,
+          "ci": [
+            0.609271523178808,
+            0.7272871116225547
+          ]
+        }
+      }
+    },
+    "scifact_official": {
+      "abstract_label_only": {
+        "precision": 0.7527,
+        "recall": 0.3349,
+        "f1": 0.4636
+      },
+      "abstract_rationalized": {
+        "precision": 0.6774,
+        "recall": 0.3014,
+        "f1": 0.4172
+      },
+      "sentence_selection": {
+        "precision": 0.6524,
+        "recall": 0.2923,
+        "f1": 0.4038
+      },
+      "sentence_label": {
+        "precision": 0.5854,
+        "recall": 0.2623,
+        "f1": 0.3623
+      }
+    }
+  },
+  "Ours: Hybrid + SciBERT-FT (k=5)": {
+    "claim_level": {
+      "accuracy": 0.5466666666666666,
+      "accuracy_ci": [
+        0.48991666666666667,
+        0.6034166666666666
+      ],
+      "macro_f1": 0.48109970482279474,
+      "macro_f1_ci": [
+        0.42320170587406675,
+        0.5383768609989775
+      ],
+      "per_class_f1": {
+        "SUPPORT": {
+          "f1": 0.5353535353535354,
+          "ci": [
+            0.44893157262905165,
+            0.6108633061160222
+          ]
+        },
+        "CONTRADICT": {
+          "f1": 0.2524271844660194,
+          "ci": [
+            0.14891646966115052,
+            0.3617071935157042
+          ]
+        },
+        "NOT ENOUGH INFO": {
+          "f1": 0.6555183946488294,
+          "ci": [
+            0.5869442628309905,
+            0.7174649859943978
+          ]
+        }
+      }
+    },
+    "scifact_official": {
+      "abstract_label_only": {
+        "precision": 0.4248,
+        "recall": 0.2297,
+        "f1": 0.2981
+      },
+      "abstract_rationalized": {
+        "precision": 0.3717,
+        "recall": 0.201,
+        "f1": 0.2609
+      },
+      "sentence_selection": {
+        "precision": 0.5672,
+        "recall": 0.2077,
+        "f1": 0.304
+      },
+      "sentence_label": {
+        "precision": 0.3433,
+        "recall": 0.1257,
+        "f1": 0.184
+      }
+    }
+  },
+  "Ours: Hybrid + DeBERTa-FT (k=3)": {
+    "claim_level": {
+      "accuracy": 0.7,
+      "accuracy_ci": [
+        0.65,
+        0.75
+      ],
+      "macro_f1": 0.6801033751011664,
+      "macro_f1_ci": [
+        0.6212041243276285,
+        0.731242695215808
+      ],
+      "per_class_f1": {
+        "SUPPORT": {
+          "f1": 0.7368421052631579,
+          "ci": [
+            0.6635514018691588,
+            0.7964601769911505
+          ]
+        },
+        "CONTRADICT": {
+          "f1": 0.5871559633027523,
+          "ci": [
+            0.4672579620724072,
+            0.6923684210526315
+          ]
+        },
+        "NOT ENOUGH INFO": {
+          "f1": 0.7163120567375887,
+          "ci": [
+            0.653804347826087,
+            0.769770122302619
+          ]
+        }
+      }
+    },
+    "scifact_official": {
+      "abstract_label_only": {
+        "precision": 0.7462,
+        "recall": 0.4641,
+        "f1": 0.5723
+      },
+      "abstract_rationalized": {
+        "precision": 0.7077,
+        "recall": 0.4402,
+        "f1": 0.5428
+      },
+      "sentence_selection": {
+        "precision": 0.681,
+        "recall": 0.3907,
+        "f1": 0.4965
+      },
+      "sentence_label": {
+        "precision": 0.6333,
+        "recall": 0.3634,
+        "f1": 0.4618
+      }
+    }
+  },
+  "Ours: Hybrid + DeBERTa-FT (k=5, Main)": {
+    "claim_level": {
+      "accuracy": 0.7133333333333334,
+      "accuracy_ci": [
+        0.6633333333333333,
+        0.76
+      ],
+      "macro_f1": 0.6972233967582805,
+      "macro_f1_ci": [
+        0.6407227687122296,
+        0.7485058161488706
+      ],
+      "per_class_f1": {
+        "SUPPORT": {
+          "f1": 0.7534883720930232,
+          "ci": [
+            0.6865598478197249,
+            0.8108334275698292
+          ]
+        },
+        "CONTRADICT": {
+          "f1": 0.6181818181818182,
+          "ci": [
+            0.5047330097087379,
+            0.7222701149425287
+          ]
+        },
+        "NOT ENOUGH INFO": {
+          "f1": 0.72,
+          "ci": [
+            0.6538346613545817,
+            0.7763323551684967
+          ]
+        }
+      }
+    },
+    "scifact_official": {
+      "abstract_label_only": {
+        "precision": 0.7372,
+        "recall": 0.4833,
+        "f1": 0.5838
+      },
+      "abstract_rationalized": {
+        "precision": 0.6934,
+        "recall": 0.4545,
+        "f1": 0.5491
+      },
+      "sentence_selection": {
+        "precision": 0.6606,
+        "recall": 0.3989,
+        "f1": 0.4974
+      },
+      "sentence_label": {
+        "precision": 0.6244,
+        "recall": 0.377,
+        "f1": 0.4702
+      }
+    }
+  },
+  "Ablation: Full Abstract (No Stage 2)": {
+    "claim_level": {
+      "accuracy": 0.5833333333333334,
+      "accuracy_ci": [
+        0.5266666666666666,
+        0.6366666666666667
+      ],
+      "macro_f1": 0.5546808720528755,
+      "macro_f1_ci": [
+        0.49314108524796524,
+        0.6105867217483445
+      ],
+      "per_class_f1": {
+        "SUPPORT": {
+          "f1": 0.5333333333333333,
+          "ci": [
+            0.4499859550561798,
+            0.6178054591446556
+          ]
+        },
+        "CONTRADICT": {
+          "f1": 0.4946236559139785,
+          "ci": [
+            0.3635815991237678,
+            0.6105784732100521
+          ]
+        },
+        "NOT ENOUGH INFO": {
+          "f1": 0.636085626911315,
+          "ci": [
+            0.5696950517836594,
+            0.6927710843373494
+          ]
+        }
+      }
+    },
+    "scifact_official": {
+      "abstract_label_only": {
+        "precision": 0.6824,
+        "recall": 0.2775,
+        "f1": 0.3946
+      },
+      "abstract_rationalized": {
+        "precision": 0.6824,
+        "recall": 0.2775,
+        "f1": 0.3946
+      },
+      "sentence_selection": {
+        "precision": 0.1565,
+        "recall": 0.3224,
+        "f1": 0.2107
+      },
+      "sentence_label": {
+        "precision": 0.1379,
+        "recall": 0.2842,
+        "f1": 0.1857
+      }
+    }
+  },
+  "Ablation: Oracle Rationales (Upper Bound)": {
+    "claim_level": {
+      "accuracy": 0.7766666666666666,
+      "accuracy_ci": [
+        0.7266666666666667,
+        0.8233333333333334
+      ],
+      "macro_f1": 0.7656992102396515,
+      "macro_f1_ci": [
+        0.7119742959775224,
+        0.8126753745880747
+      ],
+      "per_class_f1": {
+        "SUPPORT": {
+          "f1": 0.8177777777777778,
+          "ci": [
+            0.7586049441032908,
+            0.8703953434762562
+          ]
+        },
+        "CONTRADICT": {
+          "f1": 0.7058823529411765,
+          "ci": [
+            0.6019374516711057,
+            0.7973648648648648
+          ]
+        },
+        "NOT ENOUGH INFO": {
+          "f1": 0.7734375,
+          "ci": [
+            0.7095950583390529,
+            0.8267716535433071
+          ]
+        }
+      }
+    },
+    "scifact_official": {
+      "abstract_label_only": {
+        "precision": 0.859,
+        "recall": 0.6411,
+        "f1": 0.7342
+      },
+      "abstract_rationalized": {
+        "precision": 0.859,
+        "recall": 0.6411,
+        "f1": 0.7342
+      },
+      "sentence_selection": {
+        "precision": 0.9382,
+        "recall": 0.6639,
+        "f1": 0.7776
+      },
+      "sentence_label": {
+        "precision": 0.888,
+        "recall": 0.6284,
+        "f1": 0.736
+      }
+    }
+  }
+}
