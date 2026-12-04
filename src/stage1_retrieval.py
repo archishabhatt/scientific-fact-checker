@@ -71,7 +71,7 @@ def make_sliding_chunks(doc, tokenizer, max_tokens=240, stride=120):
 
 
 def build_dense_embeddings(corpus_list, model):
-    # 1. Truncated full-abstract embeddings (for truncation vs. chunking ablation)
+    #Truncated full-abstract embeddings (for truncation vs. chunking ablation)
     full_texts = [f"{d['title']}. {' '.join(d['abstract'])}" for d in corpus_list]
     trunc_embs = model.encode(
         full_texts,
@@ -81,7 +81,7 @@ def build_dense_embeddings(corpus_list, model):
         convert_to_numpy=True,
     )
 
-    # 2. Sliding-window chunk embeddings (exact in-memory vector index)
+    # Sliding-window chunk embeddings (exact in-memory vector index)
     chunk_texts, chunk_doc_ids = [], []
     for doc in tqdm(corpus_list, desc="Chunking abstracts"):
         did = int(doc["doc_id"])
